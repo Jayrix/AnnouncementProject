@@ -7,7 +7,7 @@ import Medea from "./Medea.jsx";
 //import CovidInfo from "./CovidInfo.jsx";
 import SzczepieniaCovid from "./SzczepieniaCovid.jsx";
 import Antiviral from "./Antiviral.jsx";
-import DrFiedor from "./DrFiedor.jsx";
+//import DrFiedor from "./DrFiedor.jsx";
 //import Profilaktyka40plus from "./Profilaktyka40plus.jsx";
 import Recepty from "./Recepty.jsx";
 //import TestNaPrzeciwciala from "./TestNaPrzeciwciala.jsx";
@@ -97,7 +97,6 @@ class AnnouncementList extends Component{
                 <ZleceniaRecept/>,
                 <SzczepieniaCovid/>,
                 <Medea/>,
-                <DrFiedor/>,
                 <Podomedis/>,
                 <CR />,
                 ...geers_array,

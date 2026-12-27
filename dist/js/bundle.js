@@ -498,7 +498,7 @@ var _Root2 = _interopRequireDefault(_Root);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
-var isOnline = __webpack_require__(44);
+var isOnline = __webpack_require__(43);
 
 //zmienne konfiguracyjne odswiezania
 var GET_URL = "https://jayrix.github.io/Announcement/";
@@ -23724,71 +23724,67 @@ var _Antiviral = __webpack_require__(25);
 
 var _Antiviral2 = _interopRequireDefault(_Antiviral);
 
-var _DrFiedor = __webpack_require__(26);
-
-var _DrFiedor2 = _interopRequireDefault(_DrFiedor);
-
 var _Recepty = __webpack_require__(27);
 
 var _Recepty2 = _interopRequireDefault(_Recepty);
 
-var _Maseczki = __webpack_require__(29);
+var _Maseczki = __webpack_require__(28);
 
 var _Maseczki2 = _interopRequireDefault(_Maseczki);
 
-var _Rejestracja = __webpack_require__(30);
+var _Rejestracja = __webpack_require__(29);
 
 var _Rejestracja2 = _interopRequireDefault(_Rejestracja);
 
-var _Kardiolog = __webpack_require__(31);
+var _Kardiolog = __webpack_require__(30);
 
 var _Kardiolog2 = _interopRequireDefault(_Kardiolog);
 
-var _GabinetNeurologiczny = __webpack_require__(32);
+var _GabinetNeurologiczny = __webpack_require__(31);
 
 var _GabinetNeurologiczny2 = _interopRequireDefault(_GabinetNeurologiczny);
 
-var _PracowniaUSG = __webpack_require__(33);
+var _PracowniaUSG = __webpack_require__(32);
 
 var _PracowniaUSG2 = _interopRequireDefault(_PracowniaUSG);
 
-var _PoradniaKardiologiczna = __webpack_require__(34);
+var _PoradniaKardiologiczna = __webpack_require__(33);
 
 var _PoradniaKardiologiczna2 = _interopRequireDefault(_PoradniaKardiologiczna);
 
-var _HPV = __webpack_require__(35);
+var _HPV = __webpack_require__(34);
 
 var _HPV2 = _interopRequireDefault(_HPV);
 
-var _ZleceniaRecept = __webpack_require__(36);
+var _ZleceniaRecept = __webpack_require__(35);
 
 var _ZleceniaRecept2 = _interopRequireDefault(_ZleceniaRecept);
 
-var _Ktomalek = __webpack_require__(37);
+var _Ktomalek = __webpack_require__(36);
 
 var _Ktomalek2 = _interopRequireDefault(_Ktomalek);
 
-var _AktualizacjaInfo = __webpack_require__(38);
+var _AktualizacjaInfo = __webpack_require__(37);
 
 var _AktualizacjaInfo2 = _interopRequireDefault(_AktualizacjaInfo);
 
-var _DaneRejestracja = __webpack_require__(39);
+var _DaneRejestracja = __webpack_require__(38);
 
 var _DaneRejestracja2 = _interopRequireDefault(_DaneRejestracja);
 
-var _CHUK = __webpack_require__(40);
+var _CHUK = __webpack_require__(39);
 
 var _CHUK2 = _interopRequireDefault(_CHUK);
 
-var _Profilaktyka = __webpack_require__(41);
+var _Profilaktyka = __webpack_require__(40);
 
 var _Profilaktyka2 = _interopRequireDefault(_Profilaktyka);
 
-var _Refleksologia = __webpack_require__(42);
+var _Refleksologia = __webpack_require__(41);
 
 var _Refleksologia2 = _interopRequireDefault(_Refleksologia);
 
-var _Refleksologia3 = __webpack_require__(43);
+var _Refleksologia3 = __webpack_require__(42);
 
 var _Refleksologia4 = _interopRequireDefault(_Refleksologia3);
 
@@ -23801,6 +23797,7 @@ function _possibleConstructorReturn(self, call) { if (!self) { throw new Referen
 function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
 //import CovidInfo from "./CovidInfo.jsx";
 
+//import DrFiedor from "./DrFiedor.jsx";
 //import Profilaktyka40plus from "./Profilaktyka40plus.jsx";
 
 //import TestNaPrzeciwciala from "./TestNaPrzeciwciala.jsx";
@@ -23861,7 +23858,7 @@ var AnnouncementList = function (_Component) {
         var _this = _possibleConstructorReturn(this, (AnnouncementList.__proto__ || Object.getPrototypeOf(AnnouncementList)).call(this, props));
 
         _this.state = {
-            announcements: [_react2.default.createElement(_Refleksologia2.default, null), _react2.default.createElement(_Refleksologia4.default, null), _react2.default.createElement(_Profilaktyka2.default, null), _react2.default.createElement(_CHUK2.default, null), _react2.default.createElement(_DaneRejestracja2.default, null), _react2.default.createElement(_Maseczki2.default, null), _react2.default.createElement(_AktualizacjaInfo2.default, null), _react2.default.createElement(_Ktomalek2.default, null), _react2.default.createElement(_HPV2.default, null), _react2.default.createElement(_ZleceniaRecept2.default, null), _react2.default.createElement(_PoradniaKardiologiczna2.default, null), _react2.default.createElement(_GabinetNeurologiczny2.default, null), _react2.default.createElement(_SzczepieniaCovid2.default, null), _react2.default.createElement(_Rejestracja2.default, null), _react2.default.createElement(_Kardiolog2.default, null), _react2.default.createElement(_PracowniaUSG2.default, null), _react2.default.createElement(_Recepty2.default, null), _react2.default.createElement(_Profilaktyka2.default, null), _react2.default.createElement(_DaneRejestracja2.default, null), _react2.default.createElement(_Antiviral2.default, null), _react2.default.createElement(_AktualizacjaInfo2.default, null), _react2.default.createElement(_ZleceniaRecept2.default, null), _react2.default.createElement(_SzczepieniaCovid2.default, null), _react2.default.createElement(_Medea2.default, null), _react2.default.createElement(_DrFiedor2.default, null), _react2.default.createElement(_Podomedis2.default, null), _react2.default.createElement(_CR2.default, null)].concat(geers_array, psp_array),
+            announcements: [_react2.default.createElement(_Refleksologia2.default, null), _react2.default.createElement(_Refleksologia4.default, null), _react2.default.createElement(_Profilaktyka2.default, null), _react2.default.createElement(_CHUK2.default, null), _react2.default.createElement(_DaneRejestracja2.default, null), _react2.default.createElement(_Maseczki2.default, null), _react2.default.createElement(_AktualizacjaInfo2.default, null), _react2.default.createElement(_Ktomalek2.default, null), _react2.default.createElement(_HPV2.default, null), _react2.default.createElement(_ZleceniaRecept2.default, null), _react2.default.createElement(_PoradniaKardiologiczna2.default, null), _react2.default.createElement(_GabinetNeurologiczny2.default, null), _react2.default.createElement(_SzczepieniaCovid2.default, null), _react2.default.createElement(_Rejestracja2.default, null), _react2.default.createElement(_Kardiolog2.default, null), _react2.default.createElement(_PracowniaUSG2.default, null), _react2.default.createElement(_Recepty2.default, null), _react2.default.createElement(_Profilaktyka2.default, null), _react2.default.createElement(_DaneRejestracja2.default, null), _react2.default.createElement(_Antiviral2.default, null), _react2.default.createElement(_AktualizacjaInfo2.default, null), _react2.default.createElement(_ZleceniaRecept2.default, null), _react2.default.createElement(_SzczepieniaCovid2.default, null), _react2.default.createElement(_Medea2.default, null), _react2.default.createElement(_Podomedis2.default, null), _react2.default.createElement(_CR2.default, null)].concat(geers_array, psp_array),
             movedLeft: false
 
             //buffer array for sliding
@@ -24547,47 +24544,7 @@ var Antiviral = function Antiviral(props) {
 exports.default = Antiviral;
 
 /***/ }),
-/* 26 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-    value: true
-});
-
-var _react = __webpack_require__(0);
-
-var _react2 = _interopRequireDefault(_react);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-var DrFiedor = function DrFiedor(props) {
-
-    return _react2.default.createElement(
-        "div",
-        null,
-        _react2.default.createElement(
-            "article",
-            { className: "drFiedorContent" },
-            _react2.default.createElement(
-                "p",
-                null,
-                "INFORMACJA DLA PACJENT\xD3W PANI DR. FIEDOR I PANI DR. PERCHA\u0141Y"
-            ),
-            _react2.default.createElement(
-                "p",
-                null,
-                "W zwi\u0105zku z przej\u015Bciem Pani Dr. Fiedor i Pani Dr. Percha\u0142y na emerytur\u0119, pacjenci proszeni s\u0105 o przepisywanie deklaracji do innych lekarzy."
-            )
-        )
-    );
-};
-
-exports.default = DrFiedor;
-
-/***/ }),
+/* 26 */,
 /* 27 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24641,8 +24598,7 @@ var Recepty = function Recepty(props) {
 exports.default = Recepty;
 
 /***/ }),
-/* 28 */,
-/* 29 */
+/* 28 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24708,7 +24664,7 @@ const Maseczki = (props) => {
 exports.default = Maseczki;
 
 /***/ }),
-/* 30 */
+/* 29 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24749,7 +24705,7 @@ var Rejestracja = function Rejestracja(props) {
 exports.default = Rejestracja;
 
 /***/ }),
-/* 31 */
+/* 30 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24801,7 +24757,7 @@ var Kardiolog = function Kardiolog(props) {
 exports.default = Kardiolog;
 
 /***/ }),
-/* 32 */
+/* 31 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24854,7 +24810,7 @@ var GabinetNeurologiczny = function GabinetNeurologiczny(props) {
 exports.default = GabinetNeurologiczny;
 
 /***/ }),
-/* 33 */
+/* 32 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24960,7 +24916,7 @@ var PracowniaUSG = function PracowniaUSG(props) {
 exports.default = PracowniaUSG;
 
 /***/ }),
-/* 34 */
+/* 33 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25056,7 +25012,7 @@ var PoradniaKardiologiczna = function PoradniaKardiologiczna(props) {
 exports.default = PoradniaKardiologiczna;
 
 /***/ }),
-/* 35 */
+/* 34 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25108,7 +25064,7 @@ var HPV = function HPV(props) {
 exports.default = HPV;
 
 /***/ }),
-/* 36 */
+/* 35 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25150,7 +25106,7 @@ var ZleceniaRecept = function ZleceniaRecept(props) {
 exports.default = ZleceniaRecept;
 
 /***/ }),
-/* 37 */
+/* 36 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25208,7 +25164,7 @@ var Ktomalek = function Ktomalek(props) {
 exports.default = Ktomalek;
 
 /***/ }),
-/* 38 */
+/* 37 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25251,7 +25207,7 @@ var AktualizacjaInfo = function AktualizacjaInfo(props) {
 exports.default = AktualizacjaInfo;
 
 /***/ }),
-/* 39 */
+/* 38 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25292,7 +25248,7 @@ var DaneRejestracja = function DaneRejestracja(props) {
 exports.default = DaneRejestracja;
 
 /***/ }),
-/* 40 */
+/* 39 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25328,7 +25284,7 @@ var CHUK = function CHUK(props) {
 exports.default = CHUK;
 
 /***/ }),
-/* 41 */
+/* 40 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25364,7 +25320,7 @@ var Profilaktyka = function Profilaktyka(props) {
 exports.default = Profilaktyka;
 
 /***/ }),
-/* 42 */
+/* 41 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25400,7 +25356,7 @@ var Refleksologia1 = function Refleksologia1(props) {
 exports.default = Refleksologia1;
 
 /***/ }),
-/* 43 */
+/* 42 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -25436,13 +25392,13 @@ var Refleksologia2 = function Refleksologia2(props) {
 exports.default = Refleksologia2;
 
 /***/ }),
-/* 44 */
+/* 43 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-const publicIp = __webpack_require__(45);
+const publicIp = __webpack_require__(44);
 
 const defaults = {
 	timeout: 5000,
@@ -25456,12 +25412,12 @@ module.exports = options => {
 
 
 /***/ }),
-/* 45 */
+/* 44 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-const isIp = __webpack_require__(46);
+const isIp = __webpack_require__(45);
 
 const defaults = {
 	timeout: 5000
@@ -25507,12 +25463,12 @@ module.exports.v6 = opts => {
 
 
 /***/ }),
-/* 46 */
+/* 45 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-const ipRegex = __webpack_require__(47);
+const ipRegex = __webpack_require__(46);
 
 const isIp = module.exports = x => ipRegex({exact: true}).test(x);
 isIp.v4 = x => ipRegex.v4({exact: true}).test(x);
@@ -25520,7 +25476,7 @@ isIp.v6 = x => ipRegex.v6({exact: true}).test(x);
 
 
 /***/ }),
-/* 47 */
+/* 46 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
